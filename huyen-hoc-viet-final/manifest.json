@@ -1,0 +1,16 @@
+{
+  "name": "Huyền Học Việt - Tử Vi & Mai Hoa",
+  "short_name": "Huyền Học",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#7a1c1c",
+  "description": "Ứng dụng Lập Lá Số Tử Vi, So Sánh Hợp Lá Số, Mai Hoa Dịch Số và Phong Thủy Bát Trạch.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%237a1c1c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='108' fill='%23f4efe6'%3E%E2%98%AF%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
