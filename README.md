@@ -21,4 +21,4 @@ Phiên bản hoàn chỉnh, kiến trúc module hóa (tách riêng giao diện, 
 2. Mở **Code -> Codespaces -> Create codespace on main**.
 3. Trong Terminal chạy:
    `unzip -o huyen-hoc-viet-final.zip && rm huyen-hoc-viet-final.zip && git add . && git commit -m "Deploy final app" && git push`
-4. Vào **Settings -> Pages** chọn nhánh `main` để mở web.
+4. Vào **Settings -> Pages** chọn nhánh `main` để mở web
